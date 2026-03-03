@@ -359,6 +359,14 @@
 --black-oklch: oklch(0.00 0.00 0);
 --black-ok-l: 0.00; --black-ok-c: 0.00; --black-ok-h: 0;
 
+/* ============================================
+    MMP UI Alerts and Notifications
+    ============================================ */
+--success: rgba(0, 128, 0, 1);
+--warning: rgba(235, 172, 59, 1);
+--info: rgba(141, 175, 211, 1);
+--danger: rgba(204, 0, 0, 1);
+
 /*
    === Rotary International Brand Colors === 
    https://brandcenter.rotary.org/en-us/our-brand/brand-elements/colors
