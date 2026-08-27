@@ -1,6 +1,7 @@
 # Ignore Windows Alternate Data Streams
 *:Zone.Identifier
-*:com.dropbox.attrs.DS_Store
+*:com.dropbox.attrs
+.DS_Store
 ._*
 Thumbs.db
 desktop.ini
