@@ -25,7 +25,7 @@ their usual place, and the download puts everything together:
 | Logo as PNG (transparent), JPEG or print PDF | `logo/png/`, `logo/jpeg/`, `logo/print/` |
 | Icon with no background | `icon/symbol/svg/` |
 | Icon with a long shadow | `icon/long-shadow/`: `circle`, `rounded` or `square` |
-| Browser, phone and app icons | `icon/web-and-app/` (see `icon/README.txt`) |
+| Phone and app icons | `icon/web-and-app/` (see `icon/README.txt`) |
 | Profile picture, covers and link previews | `social/` |
 | Email header and signature | `email/` |
 | Slides | `templates/slides/mmp-slides.potx` (template) or `.pptx` |
@@ -80,8 +80,8 @@ The guide has every color, with the text and background pairs that are easy to r
 
 ## Not decided yet
 
-- **Browser icon:** `favicon.svg`, `favicon.ico` and the `favicon-*.png` files are a proposal. The icon's thin lines
-  disappear at 16 px, so this version uses solid shapes. It needs approval before use.
+- **Browser icon:** there is no approved icon for browser tabs (`favicon`) yet. The icon's thin lines disappear at 16 px,
+  so it needs its own design.
 - **Print colors:** there are no CMYK or Pantone values. Files are RGB. Ask the print shop to convert and proof them.
 - **Voice:** there is no approved voice guide.
 - **Proposed values:** the 20 px line height for small text and the 16/24 px code size did not come from the website.

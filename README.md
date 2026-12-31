@@ -32,7 +32,7 @@ This repository is the authoritative source for Member Minder Pro brand colors a
    - **Theme / messaging** — `img/theme-message/`: Supporting artwork (e.g. `unite-for-good.svg`) for use in approved contexts.
 
 3. **Brand kit**
-   - `kits/member-minder-pro/`: the Member Minder Pro brand guide, color and font values, fonts, browser and app icons, social pictures, email header and signature, and templates for slides, letters, documents, social posts and web banners. Start with its `README.md`.
+   - `kits/member-minder-pro/`: the Member Minder Pro brand guide, color and font values, fonts, phone and app icons, social pictures, email header and signature, and templates for slides, letters, documents, social posts and web banners. Start with its `README.md`.
 
 ---
 
