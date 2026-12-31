@@ -1,0 +1,174 @@
+# Member Minder Pro brand file, kit 1.0.0
+#
+# File paths start at the top of the downloaded kit folder.
+# Exact colors, sizes and spacing: brand.tokens.json.
+#
+# meta, logo, color and typography follow the brand.yml format.
+# Everything under mmp_rules is our own layout.
+
+meta:
+  name:
+    full: "Member Minder Pro, LLC"
+    short: Member Minder Pro
+  description: Membership software for service organizations. Parent company of DACdb and iMembersDB.
+  link:
+    home: https://www.memberminderpro.com
+
+logo:
+  images:
+    color:
+      path: logo/svg/mmp-logo-color.svg
+      alt: Member Minder Pro. Powering DACdb and iMembersDB
+    white:
+      path: logo/svg/mmp-logo-white.svg
+      alt: Member Minder Pro. Powering DACdb and iMembersDB
+    short-color:
+      path: logo/svg/mmp-logo-no-tagline-color.svg
+      alt: Member Minder Pro
+    short-white:
+      path: logo/svg/mmp-logo-no-tagline-white.svg
+      alt: Member Minder Pro
+    symbol-red:
+      path: icon/symbol/svg/mmp-icon-color.svg
+      alt: Member Minder Pro
+    symbol-white:
+      path: icon/symbol/svg/mmp-icon-white.svg
+      alt: Member Minder Pro
+    icon:
+      path: icon/long-shadow/rounded/svg/mmp-icon-shadow-white-on-blue-rounded.svg
+      alt: Member Minder Pro
+  # "light" is the file for light backgrounds, "dark" for dark backgrounds.
+  small:
+    light: symbol-red
+    dark: symbol-white
+  medium:
+    light: short-color
+    dark: short-white
+  large:
+    light: color
+    dark: white
+
+color:
+  palette:
+    blue: "#1E224E"
+    red: "#841C30"
+    ui-blue: "#8DAFD3"
+    gold: "#C9A967"
+    ui-green: "#60A489"
+    gray: "#9F9EA5"
+    off-white: "#F8F8F8"
+    white: "#FFFFFF"
+    ink: "#030305"
+    ink-soft: "#3A3A3F"
+    page: "#EEEDF5"
+    blue-dark: "#151737"
+    blue-tile: "#30377E"
+    blue-mid: "#6A72B0"
+    blue-light: "#CFD2E6"
+    blue-tint: "#EFF0F7"
+    red-dark: "#52111E"
+    red-tint: "#FCE9ED"
+    gold-dark: "#4E3600"
+    gold-hover: "#EECD8A"
+  background: white
+  foreground: ink
+  primary: blue
+  secondary: red
+  tertiary: gold
+  success: ui-green
+  info: ui-blue
+  light: blue-tint
+  dark: blue
+
+typography:
+  fonts:
+    - family: Syne
+      source: file
+      files:
+        - path: fonts/Syne/Syne-Regular.ttf
+          weight: 400
+        - path: fonts/Syne/Syne-Bold.ttf
+          weight: 700
+    - family: Plus Jakarta Sans
+      source: file
+      files:
+        - path: fonts/Plus-Jakarta-Sans/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - path: fonts/Plus-Jakarta-Sans/PlusJakartaSans-Italic.ttf
+          weight: 400
+          style: italic
+        - path: fonts/Plus-Jakarta-Sans/PlusJakartaSans-Bold.ttf
+          weight: 700
+        - path: fonts/Plus-Jakarta-Sans/PlusJakartaSans-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: JetBrains Mono
+      source: file
+      files:
+        - path: fonts/JetBrains-Mono/JetBrainsMono-Regular.ttf
+          weight: 400
+  base:
+    family: Plus Jakarta Sans
+    weight: 400
+    size: 18px
+    line-height: 1.378
+  headings:
+    family: Syne
+    weight: 700
+    color: blue
+  monospace: JetBrains Mono
+
+mmp_rules:
+  names:
+    first_mention: "Member Minder Pro, LLC"
+    later: [Member Minder Pro, MMP, MMPro]
+    products: [DACdb, iMembersDB, DACdb Plus]
+    never: ["MemberMinder Pro", "DACDB", "iMembersdb in written text", "DACdbPlus in written text"]
+  logo:
+    clear_space: one head from the icon on every side, about a quarter of the logo's height
+    smallest_width:
+      logo: {screen: 260px, print: 50mm}
+      logo-no-tagline: {screen: 120px, print: 25mm}
+      symbol: {screen: 24px, print: 6mm}
+      long-shadow: {screen: 48px, print: 12mm}
+    print_sizes: calculated, confirm with a printer's proof
+    icon_colors: one color only. blue, red or white. black for one-color print
+    long_shadow: standalone icon only, never inside a logo
+  headings: uppercase
+  color_pairs:
+    - {text: ink, background: white, use: "Body text", contrast: 20.61}
+    - {text: ink, background: off-white, use: "Body text on a light panel", contrast: 19.40}
+    - {text: ink, background: page, use: "Body text on the page tint", contrast: 17.73}
+    - {text: ink, background: blue-tint, use: "Body text on a light card", contrast: 18.13}
+    - {text: ink-soft, background: white, use: "Secondary text", contrast: 11.31}
+    - {text: ink-soft, background: blue-tint, use: "Secondary text on a light card", contrast: 9.95}
+    - {text: blue, background: white, use: "Headings and links", contrast: 15.06}
+    - {text: blue, background: blue-tint, use: "Headings on a light card", contrast: 13.25}
+    - {text: blue, background: page, use: "Headings on the page tint", contrast: 12.96}
+    - {text: red, background: white, use: "Accent headings and labels", contrast: 9.59}
+    - {text: red, background: red-tint, use: "Notice headings", contrast: 8.23}
+    - {text: gold-dark, background: gold, use: "Gold button text", contrast: 5.05}
+    - {text: gold-dark, background: gold-hover, use: "Gold button text, pointer over it", contrast: 7.42}
+    - {text: white, background: red, use: "Text and logo on red", contrast: 9.59}
+    - {text: white, background: blue, use: "Headings, body text and logo", contrast: 15.06}
+    - {text: white, background: blue-dark, use: "Headings and body text on a dark panel", contrast: 17.36}
+    - {text: blue-light, background: blue, use: "Secondary text and captions", contrast: 10.05}
+    - {text: blue-light, background: blue-dark, use: "Secondary text on a dark panel", contrast: 11.59}
+    - {text: ui-blue, background: blue, use: "Links, icons and chart lines", contrast: 6.60}
+    - {text: ui-blue, background: blue-dark, use: "Links, icons and chart lines on a dark panel", contrast: 7.61}
+    - {text: gold, background: blue, use: "Small labels and highlights", contrast: 6.71}
+    - {text: gold, background: blue-dark, use: "Small labels and highlights on a dark panel", contrast: 7.73}
+    - {text: ui-green, background: blue, use: "Positive status and chart lines", contrast: 5.14}
+    - {text: ui-green, background: blue-dark, use: "Positive status and chart lines on a dark panel", contrast: 5.93}
+    - {text: blue-mid, background: blue, use: "Borders and dividers only, never text", contrast: 3.33}
+    - {text: blue-mid, background: blue-dark, use: "Borders and dividers only, never text", contrast: 3.84}
+  never_pairs:
+    - {text: red, background: blue, why: "Red text or a red logo on brand blue", contrast: 1.57}
+    - {text: ui-blue, background: white, why: "UI Blue text on white", contrast: 2.28}
+    - {text: gold, background: white, why: "Gold text on white", contrast: 2.24}
+    - {text: ui-green, background: white, why: "UI Green text on white", contrast: 2.93}
+  app_screens:
+    - Real product screenshots only. Never invented or generated screens.
+    - Sample data only. No real member names, emails, photos or payment details.
+    - Only in content that explains what the software does.
+  print_colors: not set. CMYK and Pantone values wait for a printer's proof.

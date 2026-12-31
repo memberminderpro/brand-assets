@@ -31,6 +31,9 @@ This repository is the authoritative source for Member Minder Pro brand colors a
    - **App Store badges** — `img/icons/Download-on-the-App-Store/` has the web (SVG) versions. The print (EPS) versions are a [separate download](https://github.com/memberminderpro/brand-assets/releases/download/app-store-badges-eps/app-store-badges-eps.zip). Keep large print files out of this repository: the CDN (jsDelivr) refuses files when the whole repository is over 50 MB.
    - **Theme / messaging** — `img/theme-message/`: Supporting artwork (e.g. `unite-for-good.svg`) for use in approved contexts.
 
+3. **Brand kit**
+   - `kits/member-minder-pro/`: the Member Minder Pro brand guide, color and font values, fonts, browser and app icons, social pictures, email header and signature, and templates for slides, letters, documents, social posts and web banners. Start with its `README.md`.
+
 ---
 
 ## Usage
@@ -104,7 +107,7 @@ Resize via CSS or `width`/`height`; do not stretch or distort. Use the correct l
 
 - The three-person icon is one color: all blue, all red or all white. Never mix colors within the icon.
 - Long-shadow icons are standalone icons only. Never place one in a logo. In a logo, the icon is the plain shape, with no background and no shadow.
-- Use long-shadow icons at 64 px or larger.
+- Use long-shadow icons at 48 px or larger.
 
 | Long-shadow icon | Icon | Background | Shadow |
 |---|---|---|---|
