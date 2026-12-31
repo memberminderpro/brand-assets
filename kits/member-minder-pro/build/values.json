@@ -1,8 +1,10 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "2026-12-31",
   "company": "Member Minder Pro, LLC",
   "website": "https://www.memberminderpro.com",
+  "address": "9900 Poplar Tent Road, Suite 115, #427, Concord, NC 28027",
+  "phone": "(833) 322-3248",
   "colors": {
     "blue":        ["#1E224E", "Brand blue", "Logo, headings, dark backgrounds"],
     "red":         ["#841C30", "Brand red", "Logo, strong accents, red panels"],

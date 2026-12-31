@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-31)
+
+- Letterhead: the company's address and phone number are filled in
+- Guide, README, AI skill and value files: the notes about print colors are gone
+
 ## 1.0.0 (2026-12-31)
 
 First complete kit.

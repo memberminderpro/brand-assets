@@ -133,7 +133,7 @@ The main identity colors used for branding, logos, and primary UI elements.
 | ![](https://singlecolorimage.com/get/841c30/20x20) | MMP Red | `--mmp-red` | `#841c30` | `rgb(132, 28, 48)` | `hsl(348, 65%, 31%)` |
 | ![](https://singlecolorimage.com/get/8dafd3/20x20) | MMP UI Blue | `--mmp-ui-blue` | `#8dafd3` | `rgb(141, 175, 211)` | `hsl(211, 44%, 69%)` |
 | ![](https://singlecolorimage.com/get/c9a967/20x20) | MMP Gold | `--mmp-gold` | `#c9a967` | `rgb(201, 169, 103)` | `hsl(40, 49%, 60%)` |
-| ![](https://singlecolorimage.com/get/60a489/20x20) | MMP UI Green | `--mmp-ui-green` | `#60a489` | `rgb(122, 157, 142)` | `hsl(154, 15%, 55%)` |
+| ![](https://singlecolorimage.com/get/60a489/20x20) | MMP UI Green | `--mmp-ui-green` | `#60a489` | `rgb(96, 164, 137)` | `hsl(156, 27%, 51%)` |
 | ![](https://singlecolorimage.com/get/f8f8f8/20x20) | MMP Off-White | `--mmp-offwhite` | `#f8f8f8` | `rgb(248, 248, 248)` | `hsl(0, 0%, 97%)` |
 | ![](https://singlecolorimage.com/get/9f9ea5/20x20) | MMP Gray | `--mmp-gray` | `#9f9ea5` | `rgb(159, 158, 165)` | `hsl(249, 4%, 63%)` |
 
@@ -190,10 +190,10 @@ The main identity colors used for branding, logos, and primary UI elements.
 ## MMP UI Green Shade System
 | Swatch | Weight | CSS Variable | Hex Code | RGB | HSL |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| ![](https://singlecolorimage.com/get/60a489/20x20) | Ultra Light | `--mmp-ui-green-ultra-light` | `#60a489` | `rgb(122, 157, 142)` | `hsl(154, 15%, 55%)` |
+| ![](https://singlecolorimage.com/get/60a489/20x20) | Ultra Light | `--mmp-ui-green-ultra-light` | `#60a489` | `rgb(96, 164, 137)` | `hsl(156, 27%, 51%)` |
 | ![](https://singlecolorimage.com/get/b3d8c8/20x20) | Light | `--mmp-ui-green-light` | `#b3d8c8` | `rgb(179, 216, 200)` | `hsl(154, 33%, 77%)` |
 | ![](https://singlecolorimage.com/get/759889/20x20) | Semi Light | `--mmp-ui-green-semi-light` | `#759889` | `rgb(117, 152, 137)` | `hsl(154, 13%, 53%)` |
-| ![](https://singlecolorimage.com/get/60a489/20x20) | **Main** | `--mmp-ui-green` | `#60a489` | `rgb(122, 157, 142)` | `hsl(154, 15%, 55%)` |
+| ![](https://singlecolorimage.com/get/60a489/20x20) | **Main** | `--mmp-ui-green` | `#60a489` | `rgb(96, 164, 137)` | `hsl(156, 27%, 51%)` |
 | ![](https://singlecolorimage.com/get/98bcad/20x20) | Hover | `--mmp-ui-green-hover` | `#98bcad` | `rgb(152, 188, 173)` | `hsl(155, 21%, 67%)` |
 | ![](https://singlecolorimage.com/get/214236/20x20) | Semi Dark | `--mmp-ui-green-semi-dark` | `#214236` | `rgb(33, 66, 54)` | `hsl(158, 33%, 19%)` |
 | ![](https://singlecolorimage.com/get/06281d/20x20) | Dark | `--mmp-ui-green-dark` | `#06281d` | `rgb(6, 40, 29)` | `hsl(161, 74%, 9%)` |

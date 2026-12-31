@@ -100,8 +100,7 @@ Blue leads. Red and gold are accents, so use them in small amounts.
 - UI Blue, gold and UI Green are too faint for text on white. Use them for text only on brand blue or the dark panel.
 
 `brand.yaml` lists every tested pair with its contrast. Keep text at 4.5:1 or higher, and 3:1 for large text and meaningful
-graphics. Don't add colors that are not in `brand.yaml`. There are no CMYK or Pantone values yet: say so, and don't convert
-them yourself.
+graphics. Don't add colors that are not in `brand.yaml`.
 
 ## Fonts
 
@@ -139,7 +138,7 @@ them yourself.
 
 - **Slides:** start from `templates/slides/mmp-slides.pptx`.
 - **Letter or document:** start from `templates/documents/mmp-letterhead.docx` or `templates/documents/mmp-document.docx`.
-  The letterhead's address and phone number are blanks to fill in.
+  The letterhead already has the company's address and phone number.
 - **Social post:** start from `templates/social-posts/mmp-social-posts.pptx`. It has announcement, tip, event and product
   posts.
 - **Social covers and link previews:** finished files are in `social/`, dark and light, for LinkedIn, Facebook, X and shared

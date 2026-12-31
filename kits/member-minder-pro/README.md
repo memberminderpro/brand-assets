@@ -80,7 +80,6 @@ The guide has every color, with the text and background pairs that are easy to r
 
 ## Not decided yet
 
-- **Print colors:** there are no CMYK or Pantone values. Files are RGB. Ask the print shop to convert and proof them.
 - **Voice:** there is no approved voice guide.
 - **Proposed values:** the 20 px line height for small text and the 16/24 px code size did not come from the website.
 
