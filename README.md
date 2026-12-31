@@ -23,7 +23,7 @@ This repository is the authoritative source for Member Minder Pro brand colors a
 
 2. **Image assets**
    - **Logos (masters)** — `img/logos/member-minder-pro/`, `img/logos/dacdb/` and `img/logos/imembersdb/`: with and without tagline, in color, white, blue and black. The Member Minder Pro logo without the tagline (`mmp-logo-no-tagline-*`) also comes in red, and its lettering is sized to match the icon height. Each has `svg/`, `png/`, `jpeg/` and `print/` (vector PDF, RGB).
-   - **Logos (existing paths)** — `img/logos/mmp-logo-color.svg`, `mmp-logo-color.png` and `mmp-logo-white.svg` hold the current artwork at their original 1050 × 261 size, so existing links keep working. `mmp-simple-logo-color.*` holds the current logo without the tagline, at its original size. For new work, use the masters. `MMP-LOGO-REDWHITE.svg` is earlier artwork, kept for existing links.
+   - **Logos (existing paths)** — `img/logos/mmp-logo-color.svg`, `mmp-logo-color.png` and `mmp-logo-white.svg` hold the current artwork at their original 1050 × 261 size, so existing links keep working. `mmp-simple-logo-color.*` holds the current logo without the tagline, at its original size. For new work, use the masters. `MMP-LOGO-REDWHITE.svg` now holds the all-white logo, kept only for existing links; use `mmp-logo-white.svg` instead.
    - **Logo archive** — `img/logos/archive/`: earlier versions, by the date they were replaced. For reference only.
    - **Brandmark** — `img/icons/brandmark/`: the three-person icon on its own, with no background.
    - **Long-shadow icons** — `img/icons/long-shadow/`: standalone icons in square, rounded and circle shapes.
