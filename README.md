@@ -22,7 +22,11 @@ This repository is the authoritative source for Member Minder Pro brand colors a
    - `css/colors.css`: CSS custom properties for Member Minder Pro’s full color systems (MMP Blue, Red, UI Blue, Gold, Green, Off-White, Gray) plus Rotary International colors. Each family includes main, light, dark, and hover shades. Use these variables in web and app projects for consistent brand colors.
 
 2. **Image assets**
-   - **Logos** — `img/logos/`: Member Minder Pro logos (e.g. `mmp-logo-color.svg`, `mmp-logo-white.svg`, `MMP-LOGO-REDWHITE.svg`, `mmp-simple-logo-color.svg`).
+   - **Logos (masters)** — `img/logos/member-minder-pro/`, `img/logos/dacdb/` and `img/logos/imembersdb/`: with and without tagline, in color, white, blue and black. Each has `svg/`, `png/`, `jpeg/` and `print/` (vector PDF, RGB).
+   - **Logos (existing paths)** — `img/logos/mmp-logo-color.svg`, `mmp-logo-color.png` and `mmp-logo-white.svg` hold the current artwork at their original 1050 × 261 size, so existing links keep working. `MMP-LOGO-REDWHITE.svg` and `mmp-simple-logo-color.*` are earlier artwork, kept for existing links.
+   - **Logo archive** — `img/logos/archive/`: earlier versions, by the date they were replaced. For reference only.
+   - **Brandmark** — `img/icons/brandmark/`: the three-person icon on its own, with no background.
+   - **Long-shadow icons** — `img/icons/long-shadow/`: standalone icons in square, rounded and circle shapes.
    - **Icons** — `img/icons/`: MMP app icons and mark (e.g. `mmp-icon.svg`, `memberminderpro.svg`), text-only lockups, and social/third-party badges (e.g. App Store, social brands) as provided.
    - **Theme / messaging** — `img/theme-message/`: Supporting artwork (e.g. `unite-for-good.svg`) for use in approved contexts.
 
@@ -94,6 +98,19 @@ Use the SVG or PNG assets from `img/logos/` and `img/icons/` directly in HTML or
 ```
 
 Resize via CSS or `width`/`height`; do not stretch or distort. Use the correct light/dark or color/white variant for your background (e.g. dark background → white logo).
+
+#### Icon rules
+
+- The three-person icon is one color: all blue, all red or all white. Never mix colors within the icon.
+- Long-shadow icons are standalone icons only. Never place one in a logo. In a logo, the icon is the plain shape, with no background and no shadow.
+- Use long-shadow icons at 64 px or larger.
+
+| Long-shadow icon | Icon | Background | Shadow |
+|---|---|---|---|
+| `white-on-blue` | `#FFFFFF` | `#30377E` | `#1E224E` |
+| `white-on-red` | `#FFFFFF` | `#841C30` | `#52111E` |
+| `red-on-white` | `#841C30` | `#FFFFFF` | `#F3E8EA` |
+| `blue-on-white` | `#1E224E` | `#FFFFFF` | `#E8E9ED` |
 
 ---
 
