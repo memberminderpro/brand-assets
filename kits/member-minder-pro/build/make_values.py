@@ -42,7 +42,7 @@ def main():
     T, L = V['type'], V['layout']
     fams = {"heading": ["Syne", "Arial", "sans-serif"], "body": ["Plus Jakarta Sans", "Arial", "sans-serif"], "code": ["JetBrains Mono", "Menlo", "monospace"]}
     famkey = {v[0]: k for k, v in fams.items()}
-    d = {"$description": f"Member Minder Pro design tokens, kit {V['version']}. Format: Design Tokens 2025.10. Logos and usage rules are in brand.yaml. Print colors (CMYK, Pantone) are not set.",
+    d = {"$description": f"Member Minder Pro design tokens, kit {V['version']}. Format: Design Tokens 2025.10. Logos and usage rules are in brand.yaml.",
          "color": color,
          "font-family": {"$type": "fontFamily", **{k: {"$value": v} for k, v in fams.items()}},
          "font-size": {"$type": "dimension", **{k: dim(v[2]) for k, v in T.items()}},
@@ -84,6 +84,6 @@ def main():
     y += [f"    - {{text: {a}, background: {b}, use: \"{u}\", contrast: {contrast(C[a][0], C[b][0]):.2f}}}" for a, b, u, _ in V['pairs']]
     y += ["  never_pairs:"] + [f"    - {{text: {a}, background: {b}, why: \"{u}\", contrast: {contrast(C[a][0], C[b][0]):.2f}}}" for a, b, u in V['never_pairs']]
     y += ["  app_screens:", "    - Real product screenshots only. Never invented or generated screens.", "    - Sample data only. No real member names, emails, photos or payment details.",
-          "    - Only in content that explains what the software does.", "  print_colors: not set. CMYK and Pantone values wait for a printer's proof."]
+          "    - Only in content that explains what the software does."]
     (K/'brand.yaml').write_text('\n'.join(y) + '\n')
 if __name__ == '__main__': main()

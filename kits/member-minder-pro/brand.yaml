@@ -1,4 +1,4 @@
-# Member Minder Pro brand file, kit 1.0.0
+# Member Minder Pro brand file, kit 1.0.1
 #
 # File paths start at the top of the downloaded kit folder.
 # Exact colors, sizes and spacing: brand.tokens.json.
@@ -171,4 +171,3 @@ mmp_rules:
     - Real product screenshots only. Never invented or generated screens.
     - Sample data only. No real member names, emails, photos or payment details.
     - Only in content that explains what the software does.
-  print_colors: not set. CMYK and Pantone values wait for a printer's proof.

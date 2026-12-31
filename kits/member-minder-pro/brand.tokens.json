@@ -1,5 +1,5 @@
 {
-  "$description": "Member Minder Pro design tokens, kit 1.0.0. Format: Design Tokens 2025.10. Logos and usage rules are in brand.yaml. Print colors (CMYK, Pantone) are not set.",
+  "$description": "Member Minder Pro design tokens, kit 1.0.1. Format: Design Tokens 2025.10. Logos and usage rules are in brand.yaml.",
   "color": {
     "$type": "color",
     "blue": {
