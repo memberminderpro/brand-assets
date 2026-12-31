@@ -1,6 +1,6 @@
 # Brand Assets
 
-This repository, `brand-assets`, is a collection of assets for use in projects that need to adhere to **Member Minder Pro, LLC** branding. It includes CSS files containing brand color variables (MemberMinder Pro and, for convenience, Rotary International), typography references, and image assets such as logos and icons for Member Minder Pro and its related family of products and brands.
+This repository, `brand-assets`, is a collection of assets for use in projects that need to adhere to **Member Minder Pro, LLC** branding. It includes CSS files containing brand color variables (Member Minder Pro and, for convenience, Rotary International), typography references, and image assets such as logos and icons for Member Minder Pro and its related family of products and brands.
 
 Use these assets and definitions as the **single source of truth** when implementing or extending Member Minder Pro branding across applications, themes, documentation, and marketing materials.
 
@@ -22,8 +22,8 @@ This repository is the authoritative source for Member Minder Pro brand colors a
    - `css/colors.css`: CSS custom properties for Member Minder Pro’s full color systems (MMP Blue, Red, UI Blue, Gold, Green, Off-White, Gray) plus Rotary International colors. Each family includes main, light, dark, and hover shades. Use these variables in web and app projects for consistent brand colors.
 
 2. **Image assets**
-   - **Logos (masters)** — `img/logos/member-minder-pro/`, `img/logos/dacdb/` and `img/logos/imembersdb/`: with and without tagline, in color, white, blue and black. Each has `svg/`, `png/`, `jpeg/` and `print/` (vector PDF, RGB).
-   - **Logos (existing paths)** — `img/logos/mmp-logo-color.svg`, `mmp-logo-color.png` and `mmp-logo-white.svg` hold the current artwork at their original 1050 × 261 size, so existing links keep working. `MMP-LOGO-REDWHITE.svg` and `mmp-simple-logo-color.*` are earlier artwork, kept for existing links.
+   - **Logos (masters)** — `img/logos/member-minder-pro/`, `img/logos/dacdb/` and `img/logos/imembersdb/`: with and without tagline, in color, white, blue and black. The Member Minder Pro logo without the tagline (`mmp-logo-no-tagline-*`) also comes in red, and its lettering is sized to match the icon height. Each has `svg/`, `png/`, `jpeg/` and `print/` (vector PDF, RGB).
+   - **Logos (existing paths)** — `img/logos/mmp-logo-color.svg`, `mmp-logo-color.png` and `mmp-logo-white.svg` hold the current artwork at their original 1050 × 261 size, so existing links keep working. `mmp-simple-logo-color.*` holds the current logo without the tagline, at its original size. For new work, use the masters. `MMP-LOGO-REDWHITE.svg` is earlier artwork, kept for existing links.
    - **Logo archive** — `img/logos/archive/`: earlier versions, by the date they were replaced. For reference only.
    - **Brandmark** — `img/icons/brandmark/`: the three-person icon on its own, with no background.
    - **Long-shadow icons** — `img/icons/long-shadow/`: standalone icons in square, rounded and circle shapes.
@@ -115,13 +115,13 @@ Resize via CSS or `width`/`height`; do not stretch or distort. Use the correct l
 
 ---
 
-## MemberMinder Pro Brand Assets: Color Palette
+## Member Minder Pro Brand Assets: Color Palette
 
-This document provides the visual swatches and technical definitions for the MemberMinder Pro color system. All colors are defined as CSS variables in [colors.css](https://github.com/memberminderpro/brand-assets/blob/main/css/colors.css).
+This document provides the visual swatches and technical definitions for the Member Minder Pro color system. All colors are defined as CSS variables in [colors.css](https://github.com/memberminderpro/brand-assets/blob/main/css/colors.css).
 
 ---
 
-### MemberMinder Pro Primary Palette
+### Member Minder Pro Primary Palette
 The main identity colors used for branding, logos, and primary UI elements.
 
 | Swatch | Color Name | CSS Variable | Hex Code | RGB | HSL |
