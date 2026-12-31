@@ -8,6 +8,6 @@ First complete kit.
 - Color, font and layout values, and tested color pairs for light and dark
 - Brand guide (PDF)
 - Fonts with their licenses
-- Phone and app icons, social pictures, email header and signature
+- Browser and app icons, social pictures, email header and signature
 - Templates: slides, letterhead, document, social posts and web banners
 - AI skill

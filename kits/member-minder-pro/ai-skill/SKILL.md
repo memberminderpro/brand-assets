@@ -69,7 +69,8 @@ asking may have approval you can't see, so let them decide.
 - A long-shadow icon stands alone. Never put it inside a logo. It also comes as `circle` and `square`, and in white on
   red, red on white and blue on white.
 - Use the `black` files only for one-color jobs, such as stamps, engraving and one-ink printing.
-- There is no approved icon for browser tabs (favicon) yet. Say so if someone asks for one, and don't make one yourself.
+- The browser tab icon is the long-shadow icon, white on blue, rounded: the files named `favicon`. They are the only
+  long-shadow files used below 48 px.
 - Alt text: "Member Minder Pro. Powering DACdb and iMembersDB" for the logo with the third line, and "Member Minder Pro"
   for the others.
 

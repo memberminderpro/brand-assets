@@ -10,7 +10,7 @@ Node packages: pptxgenjs, docx. Pictures and the guide need Google Chrome.
 |---|---|
 | `python make_values.py` | `brand.yaml`, `brand.tokens.json` |
 | `python make_fonts.py <folder with the original fonts>` | `fonts/` (only when a font changes) |
-| `python make_art.py` | Phone and app icons, social pictures, email pictures |
+| `python make_art.py` | Browser and app icons, social pictures, email pictures |
 | `python make_posts.py` | Social posts and web banners |
 | `node make_slides.js`, `node make_documents.js`, then `python make_office.py` | Slides, posts deck, letterhead, document |
 | `python make_signature.py` | Email signature |

@@ -1,10 +1,15 @@
-"""Phone and app icons, social pictures, email pictures."""
+"""Browser and app icons, social pictures, email pictures."""
 import sys, pathlib, json; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from art import *
-# --- phone and app icons
+# --- browser and app icons
 W = K/'icon/web-and-app'; W.mkdir(parents=True, exist_ok=True)
+tab = SHADOW/'rounded/svg/mmp-icon-shadow-white-on-blue-rounded.svg'
+(W/'favicon.svg').write_text(tab.read_text())
 sq = SHADOW/'square/svg/mmp-icon-shadow-white-on-blue-square.svg'
-shots([(sq, W/f'{n}.png', s, s, 1, False) for n, s in (('apple-touch-icon', 180), ('android-chrome-192', 192), ('android-chrome-512', 512), ('maskable-512', 512), ('mstile-150', 150), ('app-store-1024', 1024))])
+shots([(W/'favicon.svg', W/f'favicon-{s}.png', s, s, 1, True) for s in (16, 32, 48)] +
+      [(sq, W/f'{n}.png', s, s, 1, False) for n, s in (('apple-touch-icon', 180), ('android-chrome-192', 192), ('android-chrome-512', 512), ('maskable-512', 512), ('mstile-150', 150), ('app-store-1024', 1024))])
+ims = [Image.open(W/f'favicon-{s}.png') for s in (16, 32, 48)]
+ims[2].save(W/'favicon.ico', sizes=[(16, 16), (32, 32), (48, 48)], append_images=ims[:2])
 (W/'site.webmanifest').write_text(json.dumps({"name": "Member Minder Pro", "short_name": "MMP", "icons": [
     {"src": "/android-chrome-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/android-chrome-512.png", "sizes": "512x512", "type": "image/png"},
     {"src": "/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}], "theme_color": C['blue'], "background_color": C['blue'], "display": "standalone"}, indent=2) + '\n')
