@@ -28,6 +28,7 @@ This repository is the authoritative source for Member Minder Pro brand colors a
    - **Brandmark** — `img/icons/brandmark/`: the three-person icon on its own, with no background.
    - **Long-shadow icons** — `img/icons/long-shadow/`: standalone icons in square, rounded and circle shapes.
    - **Icons** — `img/icons/`: MMP app icons and mark (e.g. `mmp-icon.svg`, `memberminderpro.svg`), text-only lockups, and social/third-party badges (e.g. App Store, social brands) as provided.
+   - **App Store badges** — `img/icons/Download-on-the-App-Store/` has the web (SVG) versions. The print (EPS) versions are a [separate download](https://github.com/memberminderpro/brand-assets/releases/download/app-store-badges-eps/app-store-badges-eps.zip). Keep large print files out of this repository: the CDN (jsDelivr) refuses files when the whole repository is over 50 MB.
    - **Theme / messaging** — `img/theme-message/`: Supporting artwork (e.g. `unite-for-good.svg`) for use in approved contexts.
 
 ---
